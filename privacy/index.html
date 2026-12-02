@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabledesk privacy policy · Tabledesk</title><meta name="description" content="Privacy policy for Tabledesk, the Microsoft Access database viewer and editor for Windows.">
+<link rel="icon" href="../icon.png"><style>
+:root { --bg:#faf7f8; --card:#ffffff; --ink:#1a1517; --muted:#6b5f63; --line:#ece3e6; --accent:#a32b45; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#17151a; --card:#211e23; --ink:#efeaec; --muted:#ab9fa4; --line:#332e35; --accent:#f0899f; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink);
+  font: 16px/1.65 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+header { display:flex; align-items:center; gap:14px; margin-bottom:36px; }
+header img { width:44px; height:44px; border-radius:10px; }
+header a { color:var(--ink); text-decoration:none; font-weight:600; font-size:18px; }
+nav { margin-left:auto; display:flex; gap:20px; font-size:15px; }
+nav a { color:var(--muted); text-decoration:none; } nav a:hover, nav a[aria-current] { color:var(--accent); }
+h1 { font: 600 34px/1.2 "Segoe UI Variable Display","Segoe UI",system-ui,sans-serif; margin:0 0 6px; letter-spacing:-0.01em; }
+.updated { color:var(--muted); margin:0 0 28px; font-size:14px; }
+article { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:36px 40px; }
+h2 { font-size:19px; margin:30px 0 8px; } h2:first-child { margin-top:0; }
+p, li { color:var(--ink); } ul { padding-left:22px; } li { margin:4px 0; }
+a { color:var(--accent); } strong { font-weight:600; }
+code { font-family: Consolas, monospace; font-size: 14px; background: var(--line); padding: 1px 5px; border-radius: 4px; }
+.lead { font-size:18px; }
+.cards { display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+.cards a { display:block; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px;
+  color:var(--ink); text-decoration:none; } .cards a:hover { border-color:var(--accent); }
+.cards span { display:block; color:var(--muted); font-size:14px; margin-top:4px; }
+footer { color:var(--muted); font-size:13px; margin-top:36px; }
+@media (max-width: 560px) { article { padding:24px 20px; } .cards { grid-template-columns:1fr; } nav { display:none; } }
+</style></head>
+<body><main>
+<header><img src="../icon.png" alt=""><a href="../">Tabledesk</a><nav><a href="../privacy/" aria-current=page>Privacy</a><a href="../terms/">Terms</a></nav></header>
+<h1>Tabledesk privacy policy</h1><p class="updated">Last updated: 2 December 2026</p><article><p>Tabledesk ("Tabledesk", "the app") is made by PaperKite ("we", "us").</p>
+<p><strong>In short: Tabledesk works on your PC, and we collect nothing. Your databases are only ever sent somewhere if you use one of the two optional features below, and then only to the place you choose.</strong></p>
+<h2>What Tabledesk does with your databases</h2>
+<ul><li>Tabledesk opens the Access databases (<code>.accdb</code>, <code>.mdb</code>) and the CSV, Excel and other files you choose <strong>only on your PC</strong>. Queries, searches, reports, charts, exports and repairs all run on your PC.</li>
+<li>Before Tabledesk saves a change to a database, it makes a backup copy so a failed save can be undone. Backups, your settings, recent files list and per-database preferences are stored <strong>only on your PC</strong>, in Tabledesk's own app data folder. Uninstalling Tabledesk deletes them.</li>
+<li>If you tick "Remember" when you type a database password or an API key, it is stored on your PC, encrypted with Windows' own data protection so only your Windows account can read it. Otherwise it is used once and forgotten. You can remove remembered passwords and keys in the app at any time.</li>
+<li>Tabledesk keeps a small log on your PC (in the <code>Logs</code> folder of its app data folder) to help if something goes wrong. It records error messages, not the contents of your tables, and it is never sent anywhere. If you ever choose to send it to us for support, you can read it first.</li></ul>
+<h2>What we collect</h2>
+<p><strong>Nothing.</strong> Tabledesk has no account, no sign-in, no analytics, no tracking, no advertising and no telemetry. We have no server that receives anything from the app. We never see your databases, their contents, your file names or how you use the app.</p>
+<h2>When Tabledesk goes online</h2>
+<p>Tabledesk only connects to the internet in these cases, and the first two happen only when you start them yourself:</p>
+<ul><li><strong>Ask in Plain English (optional, Tabledesk Pro).</strong> If you use this feature, Tabledesk sends your question and a description of your database's <em>structure</em> (table, field, relationship and saved query names and field types) to Anthropic's Claude service, using an API key that <em>you</em> create and enter. It does not send the records in your tables. The request goes directly from your PC to Anthropic; it does not pass through us, and we never see your key, your question or the answer. Tabledesk shows you the exact structure it will send before you ask. Anthropic handles that data under its own terms and privacy policy: <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>. If you never use this feature, nothing is sent.</li>
+<li><strong>Move to Server (optional, Tabledesk Pro).</strong> If you use this feature, Tabledesk copies your database to the SQL Server, PostgreSQL or MySQL/MariaDB server whose address you type in. The data goes directly from your PC to that server; it does not pass through us. The server's password is used for that connection only and is never stored.</li>
+<li><strong>Microsoft Store.</strong> When you buy or restore <strong>Tabledesk Pro</strong>, when Tabledesk checks that your Pro purchase is still valid, or when you choose to rate the app, it uses the Microsoft Store system built into Windows. That exchange is between your PC and Microsoft; we receive only the usual sales reports and reviews Microsoft gives to every Store publisher (such as the number of sales and the country), never your databases. Microsoft's handling of these is covered by the Microsoft Privacy Statement: <a href="https://privacy.microsoft.com/privacystatement">https://privacy.microsoft.com/privacystatement</a></li></ul>
+<p>Links you click inside your own data (for example a Hyperlink field) open in your web browser, like any other link.</p>
+<h2>Children</h2>
+<p>Tabledesk is a productivity tool and is not directed at children. We collect no information from anyone, including children.</p>
+<h2>Your rights</h2>
+<p>Because we hold no personal data about you, there is nothing for us to access, correct or delete. Everything Tabledesk keeps is on your PC, under your control. For data you send to Anthropic or to your own server, contact that provider.</p>
+<h2>Changes</h2>
+<p>If this policy ever changes, the new version will be posted at this address with a new date. Any change that would collect data would require your clear consent first, and none is planned.</p>
+<h2>Contact</h2>
+<p>Questions? Contact PaperKite at: <a href="mailto:adithyakrishnan.vinod@gmail.com">adithyakrishnan.vinod@gmail.com</a></p></article>
+<footer>Tabledesk is made by PaperKite. Your databases never leave your PC unless you choose to send them.</footer>
+</main></body></html>
